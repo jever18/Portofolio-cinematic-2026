@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEMATIC INTERACTIVE PORTFOLIO 2026</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="noise-layer" style="pointer-events: none;"></div>
+
+    <nav class="control-panel fixed-top p-4 d-flex justify-content-center">
+    <div class="glass-ui p-2 px-4 rounded-pill d-flex align-items-center gap-3">
+        <div class="logo-area pe-2">
+            <a href="#" class="logo-text">JD<span class="text-neon">18</span></a>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="music-visualizer-mini d-flex align-items-end gap-1">
+            <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        </div>
+        <button id="audio-toggle" class="btn-icon">
+            <span id="audio-status">AUDIO OFF</span>
+        </button>
+        
+        <div class="divider"></div>
+        
+        <button id="perf-mode" class="btn-icon">PERFORMANCE</button>
+    </div>
+</nav>
+
+
+    <section id="intro-overlay" class="vh-100 w-100 d-flex flex-column justify-content-center align-items-center position-fixed top-0 start-0">
+        <div class="container text-center">
+            <div class="overflow-hidden">
+                <h1 class="cinematic-title text-gradient mb-0">CINEMATIC</h1>
+            </div>
+            <div class="overflow-hidden">
+                <h1 class="cinematic-title text-outline">PORTFOLIO <span class="year-accent">2026</span></h1>
+            </div>
+            <div class="mt-4">
+                <p class="sub-lead opacity-50 tracking-widest text-uppercase">Bukan sekadar dilihat, tapi dirasakan</p>
+            </div>
+            <div class="mt-5 button-container">
+                <button class="enter-btn btn-experience">
+                    <span class="btn-content">ENTER EXPERIENCE</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    
+
+    <main id="main-content" style="display: none;">
+    <canvas id="visualizer-canvas"></canvas>
+
+    <div id="story-wrapper">
+        
+     <section class="chapter section-story d-flex align-items-center" id="origin">
+            <div class="container">
+                <div class="row align-items-center">
+                 <div class="col-md-7">
+        <span class="chapter-number text-neon">01</span>
+        <h2 class="reveal-text display-1 fw-bold">THE ORIGIN</h2>
+        <p class="reveal-text lead text-secondary mt-4">
+            Lahir dari rasa penasaran akan perpaduan antara kode dan seni. 
+            Saya bukan sekadar developer; saya adalah digital storyteller yang 
+            menggunakan teknologi sebagai kuas untuk melukis pengalaman.
+        </p>
+    </div>
+
+                 <div class="col-md-5">
+                 <div class="reveal-text profile-frame-container">
+            <div class="profile-frame">
+                <img src="img/jev.webp" alt="JD18 Profile" class="profile-img">
+                <div class="glass-reflection"></div>
+            </div>
+        </div>
+                 </div>
+                </div>
+            </div>
+        </section>
+
+     <section class="chapter section-story d-flex align-items-center" id="skills">
+    <div class="container text-center">
+        <span class="chapter-number text-neon">02</span>
+        <h2 class="reveal-text display-1 fw-bold">CAPABILITIES</h2>
+        
+        <div class="row mt-5 g-4">
+            <div class="col-md-3 skill-card-wrapper reveal-text">
+                <div class="skill-card glass-ui">
+                    <div class="icon-box">
+                        <i class="bi bi-braces"></i> <div class="pulse-ring"></div>
+                    </div>
+                    <h3 class="h2 mt-3">Frontend</h3>
+                    <p class="text-secondary small">HTML / CSS / React / Next.js</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 skill-card-wrapper reveal-text">
+                <div class="skill-card glass-ui">
+                    <div class="icon-box">
+                        <i class="bi bi-command"></i> <div class="pulse-ring"></div>
+                    </div>
+                    <h3 class="h2 mt-3">Interaction</h3>
+                    <p class="text-secondary small">GSAP / Framer Motion</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 skill-card-wrapper reveal-text">
+                <div class="skill-card glass-ui">
+                    <div class="icon-box">
+                        <i class="bi bi-cpu"></i> <div class="pulse-ring"></div>
+                    </div>
+                    <h3 class="h2 mt-3">Creative</h3>
+                    <p class="text-secondary small">Three.js / WebGL / Canvas</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 skill-card-wrapper reveal-text">
+                <div class="skill-card glass-ui">
+                    <div class="icon-box">
+                        <i class="bi bi-soundwave"></i><div class="pulse-ring"></div>
+                    </div>
+                    <h3 class="h2 mt-3">Sound</h3>
+                    <p class="text-secondary small">Web Audio API / Visualizer</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+      <section class="chapter section-story" id="portfolio">
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-md-6">
+                <span class="chapter-number text-neon">03</span>
+                <h2 class="reveal-text display-1 fw-bold">WORKS</h2>
+                <p class="reveal-text lead text-secondary">Eksplorasi digital yang menggabungkan estetika dan performa.</p>
+            </div>
+        </div>
+
+        <div class="row g-4 journey-grid">
+            <div class="col-md-6 project-item reveal-text">
+                <div class="project-card glass-ui" data-project="01">
+                    <div class="project-img-wrapper">
+                        <img src="img/IMG_20260106_090133.jpg" alt="Project 1">
+                        <div class="project-overlay">
+                            <span>VIEW DETAILS</span>
+                        </div>
+                    </div>
+                    <div class="project-info p-4">
+                        <h4 class="text-neon mb-1">CHRISTMAS CARD</h4>
+                        <p class="text-secondary small">Web Design / Interaction</p>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-6 project-item reveal-text">
+                <div class="project-card glass-ui" data-project="02">
+                    <div class="project-img-wrapper">
+                        <img src="img/IMG_20260106_140600.jpg" alt="Project 1">
+                        <div class="project-overlay">
+                            <span>VIEW DETAILS</span>
+                        </div>
+                    </div>
+                    <div class="project-info p-4">
+                        <h4 class="text-neon mb-1">RUNNING WEB</h4>
+                        <p class="text-secondary small">Web Design, Database / Interaction</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </div>
+</section>
+
+      <div id="project-modal" class="modal-overlay">
+    <div class="modal-content glass-ui">
+        <button class="close-modal">&times;</button>
+        <div class="modal-body p-5">
+            <div class="row">
+                <div class="col-md-6">
+                    <img id="modal-img" src="" class="img-fluid rounded-4 mb-4">
+                </div>
+                <div class="col-md-6">
+                    <h2 id="modal-title" class="text-neon display-5 fw-bold mb-3"></h2>
+                    <div class="mb-4">
+                        <h5 class="text-white fw-bold">Masalah</h5>
+                        <p id="modal-problem" class="text-secondary"></p>
+                    </div>
+                    <div class="mb-4">
+                        <h5 class="text-white fw-bold">Solusi</h5>
+                        <p id="modal-solution" class="text-secondary"></p>
+                    </div>
+                    <div class="mb-4">
+                        <h5 class="text-white fw-bold">Tech Stack</h5>
+                        <div id="modal-tech" class="d-flex gap-2 flex-wrap"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+      <section class="chapter section-story d-flex align-items-center" id="ending">
+    <div class="container text-center">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <span class="chapter-number text-neon">04</span>
+                <div class="quote-wrapper my-5">
+                    <h2 class="reveal-text display-4 fw-bold italic-style">
+                        "The best way to predict the future is to <span class="text-neon">create it."</span>
+                    </h2>
+                    <p class="reveal-text text-secondary">— Alan Kay</p>
+                </div>
+
+                <div class="reveal-text d-flex flex-wrap justify-content-center gap-4 mt-5">
+                    <a href="CV.pdf" class="enter-btn btn-experience px-5">
+                        <span class="btn-content">DOWNLOAD CV</span>
+                    </a>
+                    <a href="mailto:jeverduly456@gmail.com" class="btn-outline-neon">
+                        CONTACT ME
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+     <footer class="footer-cinematic py-5">
+    <div class="container">
+        <div class="footer-line mb-4"></div>
+        <div class="row align-items-center">
+            <div class="col-md-4 text-start">
+                <p class="small text-secondary m-0">DESIGNED & BUILT BY</p>
+                <h5 class="text-white fw-bold">JEVERSON DULY <span class="text-neon">©2026</span></h5>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="footer-socials d-flex justify-content-center gap-4">
+                    <a href="https://github.com/jever18" class="social-link"><i class="bi bi-github"></i> GITHUB</a>
+                    <a href="https://www.tiktok.com/@sonduly?_r=1&_t=ZS-9346o9KYZvg" class="social-link"><i class="bi bi-tiktok"></i> TIKTOK</a>
+                    <a href="https://www.instagram.com/jever_duly?igsh=b3B6eWd0cTl2YmI0" class="social-link"><i class="bi bi-instagram"></i> INSTAGRAM</a>
+                </div>
+            </div>
+            <div class="col-md-4 text-end">
+                <p class="small text-secondary m-0">STATUS</p>
+                <p class="text-neon m-0 small"><span class="pulse-dot"></span> SYSTEM_STABLE_V2</p>
+            </div>
+        </div>
+    </div>
+</footer>
+        </div>
+
+
+</main>
+
+    <audio id="ambient-sound" loop preload="auto">
+        <source src="Calm Cinematic Background Music No Copyright Cinematic Ambient Royalty Free Music Background Music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
